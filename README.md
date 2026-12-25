@@ -3,4 +3,6 @@ My Sem-II project built on Java, for the purpose of Room Allocation, considering
 
 [Upgraded version of this in progress.. it will be dealt soon]
 
-[Merry everything and a happy always-Merry Christmas]
+[Merry everything and a happy always-Merry Christmas @ Dec 25, 2026]
+
+[Today last project will be hopefully over...then work with Chronoscope, health App etc newer versions]
