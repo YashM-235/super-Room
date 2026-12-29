@@ -8,3 +8,5 @@ My Sem-II project built on Java, for the purpose of Room Allocation, considering
 [Dec 28 =>New updates on Chronoscope,etc]
 
 [Dec 29 =>New updates on Chronoscope soon, enjoy with family for now.]
+
+[Dec 30 => Expected work today]
