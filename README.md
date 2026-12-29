@@ -4,4 +4,7 @@ My Sem-II project built on Java, for the purpose of Room Allocation, considering
 [Merry everything and a happy always-Merry Christmas @ Dec 25, 2026]
 
 [Dec 27 =>New updates on Chronoscope,etc]
+
 [Dec 28 =>New updates on Chronoscope,etc]
+
+[Dec 29 =>New updates on Chronoscope soon, enjoy with family for now.]
