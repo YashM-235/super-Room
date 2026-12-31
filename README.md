@@ -11,4 +11,6 @@ My Sem-II project built on Java, for the purpose of Room Allocation, considering
 
 [Dec 30 => Expected work today]
 
-[Dec 31 => New work soon]
+[Dec 31 => New work soon... Happy New Year 2027]
+
+[Dec 31 => Happy New Year 2027]
